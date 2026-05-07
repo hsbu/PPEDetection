@@ -1,0 +1,10 @@
+data/
+docs/
+.*/
+models/
+notebooks/runs/
+results/person_detection/
+results/runs/
+results/ppe_detection/
+results/*.pt
+*.md
