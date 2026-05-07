@@ -8,3 +8,4 @@ results/runs/
 results/ppe_detection/
 results/*.pt
 *.md
+scripts/runs/
