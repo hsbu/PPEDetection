@@ -1,0 +1,9 @@
+path: /kaggle/working/ppe_detection
+train: images/train
+val: images/val
+nc: 4
+names:
+- bare_head
+- bare_shirt
+- helmet
+- safety_vest
